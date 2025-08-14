@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/Desktop/MLops/MLFlow/2-DLMLFLow/mlruns/679421834168092855/4bfc773b99cf4578bef4740f702d3876/artifacts
+end_time: 1754654591085
+entry_point_name: ''
+experiment_id: '679421834168092855'
+lifecycle_stage: active
+run_id: 4bfc773b99cf4578bef4740f702d3876
+run_name: aged-midge-129
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754654448865
+status: 3
+tags: []
+user_id: HP

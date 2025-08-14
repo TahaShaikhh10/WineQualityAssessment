@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/HP/Desktop/MLops/MLFlow/2-DLMLFLow/mlruns/679421834168092855/models/m-06a9ac2d6c1b498785640281dbf758a0/artifacts
+creation_timestamp: 1754654559262
+experiment_id: '679421834168092855'
+last_updated_timestamp: 1754654574337
+model_id: m-06a9ac2d6c1b498785640281dbf758a0
+model_type: null
+name: model
+source_run_id: e224a8a2db2040bfa242a9b2b036b738
+status: 2
+status_message: null

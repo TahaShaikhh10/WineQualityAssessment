@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/Desktop/MLops/MLFlow/2-DLMLFLow/mlruns/679421834168092855/b3f0306c9793478797d8f63747ca7875/artifacts
+end_time: 1754654537134
+entry_point_name: ''
+experiment_id: '679421834168092855'
+lifecycle_stage: active
+run_id: b3f0306c9793478797d8f63747ca7875
+run_name: chill-bird-98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754654511930
+status: 3
+tags: []
+user_id: HP

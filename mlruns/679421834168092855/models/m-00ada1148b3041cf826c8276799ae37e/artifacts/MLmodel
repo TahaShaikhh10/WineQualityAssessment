@@ -1,0 +1,28 @@
+artifact_path: file:///C:/Users/HP/Desktop/MLops/MLFlow/2-DLMLFLow/mlruns/679421834168092855/models/m-00ada1148b3041cf826c8276799ae37e/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.11.5
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.19.0
+    model_type: keras
+    save_format: tf
+is_signature_from_type_hint: false
+mlflow_version: 3.2.0
+model_id: m-00ada1148b3041cf826c8276799ae37e
+model_size_bytes: 28783
+model_uuid: m-00ada1148b3041cf826c8276799ae37e
+prompts: null
+run_id: c88641f5a8d949bc9b84e84e13d9022f
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 11]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-08-08 12:02:20.722839'

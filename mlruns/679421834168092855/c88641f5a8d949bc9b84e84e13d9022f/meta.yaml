@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HP/Desktop/MLops/MLFlow/2-DLMLFLow/mlruns/679421834168092855/c88641f5a8d949bc9b84e84e13d9022f/artifacts
+end_time: 1754654555588
+entry_point_name: ''
+experiment_id: '679421834168092855'
+lifecycle_stage: active
+run_id: c88641f5a8d949bc9b84e84e13d9022f
+run_name: intelligent-foal-983
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754654537203
+status: 3
+tags: []
+user_id: HP
